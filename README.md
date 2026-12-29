@@ -1,115 +1,147 @@
-# 📊 Customer Behavior Analysis | Python, SQL & Power BI
+# 📊 Data Analytics Project | Python, SQL & Power BI
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+## 📌 1. Project Overview
 
-## 📌 Project Overview
+This project focuses on analyzing raw data and transforming it into meaningful business insights using Python, SQL, and Power BI. It covers the complete data analytics workflow, including data loading, cleaning, exploratory data analysis (EDA), SQL-based analysis, and interactive dashboard development.
 
-Customer Behavior Analysis is an end-to-end Data Analytics project designed to understand customer purchasing patterns, preferences, and subscription behavior using **Python, SQL (PostgreSQL), and Power BI**.
+The main objective is to identify patterns, trends, and business insights that support data-driven decision-making.
 
-The project focuses on transforming raw customer data into meaningful business insights through data cleaning, exploratory data analysis (EDA), SQL querying, and interactive dashboard development.
+## 📂 2. Dataset
 
-The primary objective is to identify customer trends, analyze revenue contributions, understand repeat purchasing behavior, and explore factors influencing customer subscription decisions.
+- Dataset: customer_shopping_behavior (1)
+- Format: CSV / Excel
+- Description: Contains records and attributes used to perform data analysis and extract business insights.
 
-## 🎯 Project Objectives
+## 🛠️ 3. Tools & Technologies
 
-- Analyze customer demographics and purchasing behavior.
-- Identify purchasing patterns across different age groups.
-- Evaluate revenue contribution by customer segments.
-- Understand repeat customer purchasing behavior.
-- Analyze customer subscription trends.
-- Develop an interactive dashboard for business reporting.
-- Generate actionable insights to support data-driven decisions.
-
-## 🛠️ Tools & Technologies
-
-| Technology | Purpose |
+| Tools | Purpose |
 |---|---|
-| Python | Data cleaning and exploratory data analysis |
-| Pandas | Data manipulation and preprocessing |
-| NumPy | Numerical computations |
-| PostgreSQL | SQL-based business analysis |
-| Power BI | Interactive dashboard and visualization |
-| Jupyter Notebook | Python development and analysis |
+| Python | Data analysis and preprocessing |
+| Pandas | Data manipulation and cleaning |
+| NumPy | Numerical operations |
+| Matplotlib & Seaborn | Data visualization |
+| PostgreSQL / MySQL / SQL Server | SQL queries and database analysis |
+| Power BI | Interactive dashboard development |
+| Jupyter Notebook | Python coding and EDA |
 
-## 🔄 Project Workflow
+## 🔄 4. Project Steps
 
-1. **Data Collection:** Imported the customer dataset for analysis.
-2. **Data Cleaning:** Handled missing values, duplicate records, and inconsistent data using Python.
-3. **Exploratory Data Analysis:** Explored customer demographics, purchasing patterns, and revenue trends.
-4. **SQL Analysis:** Used PostgreSQL queries, aggregations, filtering, and grouping to answer business questions.
-5. **Data Visualization:** Developed charts and visualizations to identify important customer trends.
-6. **Power BI Dashboard:** Created an interactive dashboard to monitor KPIs and customer behavior.
-7. **Business Insights:** Interpreted analytical results to support business decision-making.
+**Step 1: Data Loading**
+- Imported the dataset into Python using Pandas.
+- Explored the dataset structure and dimensions.
 
-## 📈 Key Business Analysis
+**Step 2: Exploratory Data Analysis (EDA)**
+- Analyzed data distributions and patterns.
+- Identified trends and relationships.
+- Created visualizations to understand the dataset.
 
-- Customer purchasing behavior and demographic analysis.
-- Revenue contribution across different age groups.
-- Repeat customer analysis based on previous purchases.
-- Customer subscription behavior and purchasing patterns.
-- Customer segmentation and purchase trends.
-- Identification of important business insights using SQL.
+**Step 3: Data Cleaning**
+- Handled missing and duplicate values.
+- Corrected inconsistent data.
+- Improved data quality for further analysis.
 
-## 📊 Power BI Dashboard
+**Step 4: SQL Analysis**
+- Loaded cleaned data into the SQL database.
+- Performed SELECT, WHERE, GROUP BY, ORDER BY, and JOIN operations.
+- Used aggregate functions and subqueries.
+- Answered important business questions using SQL.
 
-The Power BI dashboard provides an interactive view of customer behavior, purchasing trends, revenue distribution, and subscription patterns.
+**Step 5: Power BI Dashboard**
+- Connected the dataset to Power BI.
+- Created KPI cards and interactive charts.
+- Designed dashboards to highlight key findings.
+- Added filters and slicers for better analysis.
+
+**Step 6: Reporting**
+- Summarized the analysis and important findings.
+- Prepared a business report with key insights and conclusions.
+
+## 📊 5. Dashboard
+
+Developed an interactive Power BI dashboard to present important KPIs, trends, and analytical findings.
 
 **Dashboard Preview:**
+<img width="1162" height="632" alt="Screenshot 2026-12-29 170403" src="https://github.com/user-attachments/assets/72347626-e884-485b-8315-e7318c766528" />
 
-<!-- Add your Power BI dashboard screenshot here -->
-![Customer Behavior Dashboard](images/customer_behavior_dashboard.png)
 
-## 📂 Project Structure
+## 📈 6. Results & Insights
+
+- Identified important patterns and trends in the dataset.
+- Improved data quality through preprocessing and cleaning.
+- Extracted meaningful business insights using SQL.
+- Developed interactive visualizations using Power BI.
+- Presented analytical findings to support data-driven decisions.
+
+## 🚀 7. How to Run
+
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/your-username/your-repository.git
+   ```
+
+2. Navigate to the project directory:
+
+   ```bash
+   cd your-repository
+   ```
+
+3. Install the required Python libraries:
+
+   ```bash
+   pip install pandas numpy matplotlib seaborn jupyter
+   ```
+
+4. Open Jupyter Notebook:
+
+   ```bash
+   jupyter notebook
+   ```
+
+5. Run the Python notebook to perform data cleaning and EDA.
+
+6. Import the dataset into PostgreSQL, MySQL, or SQL Server and execute the SQL queries.
+
+7. Open the Power BI `.pbix` file to explore the interactive dashboard.
+
+## 📁 8. Project Structure
 
 ```text
-Customer-Behavior-Analysis/
+Data-Analytics-Project/
 │
 ├── Dataset/
-│   └── customer_data.csv
+│   └── dataset.csv
 │
 ├── Python/
-│   └── Customer_Behavior_Analysis.ipynb
+│   └── data_analysis.ipynb
 │
 ├── SQL/
-│   └── Customer_Analysis_Queries.sql
+│   └── analysis_queries.sql
 │
 ├── PowerBI/
-│   └── Customer_Behavior_Dashboard.pbix
+│   └── dashboard.pbix
+│
+├── Report/
+│   └── project_report.pdf
 │
 ├── images/
-│   └── customer_behavior_dashboard.png
+│   └── dashboard.png
 │
 └── README.md
 ```
 
-## 💡 Key Outcomes
+## 🎯 9. Skills Demonstrated
 
-- Gained insights into customer purchasing patterns and preferences.
-- Identified revenue contribution across customer age groups.
-- Explored the relationship between repeat purchases and subscriptions.
-- Developed an interactive Power BI dashboard for business reporting.
-- Applied an end-to-end data analytics workflow using multiple technologies.
-
-## 🧠 Skills Demonstrated
-
+- Python Programming
 - Data Cleaning & Preprocessing
 - Exploratory Data Analysis (EDA)
-- Python Programming
 - SQL Query Writing
-- PostgreSQL Database Analysis
+- Database Management
 - Data Visualization
 - Power BI Dashboard Development
 - Business Intelligence
 - Analytical Thinking
-- Data-Driven Decision Making
-
-## 🚀 Conclusion
-
-This project demonstrates the practical application of Python, SQL, and Power BI in solving real-world business problems. By combining data preprocessing, exploratory analysis, database querying, and interactive visualization, the project transforms raw customer data into meaningful insights that can help businesses better understand their customers and improve decision-making.
+- Business Reporting
 
 ## 👨‍💻 Author
 
@@ -117,8 +149,6 @@ This project demonstrates the practical application of Python, SQL, and Power BI
 
 Aspiring Data Analyst | Python | SQL | Power BI | Data Analytics
 
-📌 GitHub: [[Add Your GitHub Profile Link](https://github.com/)](https://github.com/vedantgangane02/Customer_Behavior_Analysis)
-
----
+📌 GitHub: https://github.com/vedantgangane02/Customer_Behavior_Analysis
 
 ⭐ If you find this project useful, consider giving it a star!
